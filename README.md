@@ -50,11 +50,11 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 
 <div align="center">
 
-![Martin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=killer13233&show_icons=true&theme=tokyonight&hide_border=true&locale=es)
+![Martin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=martinpalacios-dev&show_icons=true&theme=tokyonight&hide_border=true&locale=es)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=killer13233&layout=compact&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=martinpalacios-dev&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=killer13233&theme=tokyonight&hide_border=true&locale=es)
+![GitHub Streak](https://streak-stats.demolab.com?user=martinpalacios-dev&theme=tokyonight&hide_border=true&locale=es)
 
 </div>
 
@@ -62,7 +62,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 
 ## 🚀 Proyectos Destacados
 
-### 🧾 [SistemaFacturacion](https://github.com/killer13233/SistemaFacturacion)
+### 🧾 [SistemaFacturacion](https://github.com/martinpalacios-dev/SistemaFacturacion)
 
 > Sistema de facturación desarrollado como proyecto académico en la UTA.
 
@@ -90,7 +90,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=killer13233&theme=tokyo-night&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=martinpalacios-dev&theme=tokyo-night&hide_border=true)
 
 </div>
 
@@ -122,7 +122,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 [![Gmail Personal](https://img.shields.io/badge/Gmail-martin03pl@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:martin03pl@gmail.com)
 [![Gmail UTA](https://img.shields.io/badge/UTA-mpalacios6776@uta.edu.ec-0072CE?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mpalacios6776@uta.edu.ec)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0961351649-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/593961351649)
-[![GitHub](https://img.shields.io/badge/GitHub-killer13233-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/killer13233)
+[![GitHub](https://img.shields.io/badge/GitHub-martinpalacios-dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/martinpalacios-dev)
 
 </div>
 
@@ -136,7 +136,7 @@ Soy estudiante de **Ingeniería en Software** en la **Universidad Técnica de Am
 
 ---
 
-![Visitor Count](https://komarev.com/ghpvc/?username=killer13233&color=2e97f7&style=flat-square&label=Visitas+al+perfil)
+![Visitor Count](https://komarev.com/ghpvc/?username=martinpalacios-dev&color=2e97f7&style=flat-square&label=Visitas+al+perfil)
 
 ⭐ **Si algo de lo que hago te parece útil, ¡dale una estrella!** ⭐
 
